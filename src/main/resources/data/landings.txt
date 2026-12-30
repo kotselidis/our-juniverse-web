@@ -1,0 +1,599 @@
+# The six landings on the Moon, and one on Mars, which has its path in descent.txt. * mission | latitude | longitude | contact (UTC) | mission clock then | sound of the radio | sha256 | second of the contact in it | the picture begins, seconds from the contact
+# + seconds:feet above the ground, as the crew read them out; between them, and before the first one, a smooth curve | seconds:meters still to go, put together from their speeds and from what the guidance was made to do
+# seconds | who | what they said on the radio or to each other
+*apollo11|0.67416|23.47314|1969-07-20T20:17:40|102:45:40|https://apollojournals.org/alsj/a11/a11a1023114-4746.mp3|f08a8f45ffe6effcde4954924de5414a63111e1fa33322646dccfbcc8f17ac83|863.0|-440
++-470:36500 -440:34300 -400:31000 -366:25500 -330:19800 -313:16500 -285:11700 -270:9500 -245:7000 -229:5000 -207:3000 -189:2000 -177:1400 -159:750 -153:700 -149:600 -144:540 -134:400 -127:350 -125:330 -114:300 -108:270 -93:250 -84:220 -76:200 -69:160 -60:120 -55:100 -46:75 -32:60 -23:40 -19:30 -13:20 -5:9 0:5.6 2:0|-470:131000 -440:109000 -400:82000 -366:61000 -330:41000 -300:26500 -270:14800 -245:8300 -229:5900 -207:3900 -189:2750 -177:2150 -159:1420 -144:950 -134:760 -114:460 -93:260 -76:165 -55:85 -46:55 -32:28 -23:16 -13:7 0:0.5 2:0
+-440.0|Aldrin|Got the Earth straight out our front window.
+-439.0|Armstrong|Sure do. Houston, you're looking at our Delta-H.
+-435.0|Duke|That's affirmative.
+-434.0|Armstrong|Program Alarm.
+-432.0|Duke|It's looking good to us. Over.
+-430.0|Armstrong|It's a 1202.
+-428.0|Aldrin|1202.
+-418.0|Armstrong|What is it? Let's incorporate.
+-415.3|Armstrong|Give us a reading on the 1202 Program Alarm.
+-407.0|Duke|Roger. We got you... We're Go on that alarm.
+-401.0|Armstrong|Roger. 330.
+-399.0|Duke|6 plus 25. Throttle down...
+-398.0|Aldrin|Okay. Looks like about 820...
+-397.0|Duke|6 plus 25, throttle down.
+-394.0|Aldrin|Roger. Copy.
+-392.0|Armstrong|6 plus 25.
+-386.0|Aldrin|Same alarm, and it appears to come up when we have a 16/68 up.
+-383.0|Duke|Roger. Copy.
+-380.0|Duke|Eagle, Houston. We'll monitor your Delta-H.
+-376.0|Aldrin|Yes, it's coming down beautifully.
+-372.0|Duke|Delta-H...
+-371.0|Armstrong|Roger, it looks good now.
+-370.0|Duke|Roger. Delta-H is looking good to us.
+-366.0|Aldrin|Wow! Throttle down...
+-365.0|Armstrong|Throttle down on time.
+-364.0|Duke|Roger. We copy throttle down...
+-362.0|Aldrin|You can feel it in here when it throttles down.
+-359.4|Aldrin|Better than the simulator.
+-358.0|Duke|Rog.
+-352.0|Aldrin|AGS and PGNS look real close.
+-350.0|Armstrong|Okay. No flags. RCS is good. DPS is good. Pressure...Okay.
+-332.0|Duke|At 7 minutes, you're looking great to us, Eagle.
+-327.0|Aldrin|Okay.
+-326.7|Aldrin|I'm still on Slew so we may tend to lose as we gradually pitch over.
+-322.1|Aldrin|Let me try Auto again now and see what happens.
+-319.0|Duke|Roger.
+-317.0|Aldrin|Okay. Looks like it's holding.
+-316.0|Duke|Roger. We got good data.
+-313.0|Armstrong|Okay, 7:30 coming up. Should be.... tad long.
+-293.0|Armstrong|And I have the window. view out the window.
+-291.0|Duke|Eagle, Houston. It's Descent 2 fuel to Monitor. Over.
+-285.0|Armstrong|Going to 2. Coming up on 8 minutes.
+-279.0|Aldrin|Give us an estimated switchover time please, Houston.
+-275.0|Duke|Roger. Standby. You're looking great at 8 minutes.
+-270.0|Aldrin|You're at 7000. Looking good.
+-268.0|Duke|Eagle, you've got 30 seconds to P64.
+-261.0|Aldrin|Roger.
+-253.0|Duke|Eagle, Houston. Coming up 8:30; you're looking great.
+-245.0|Armstrong|P64.
+-243.0|Duke|We copy.
+-229.0|Armstrong|Okay. 5000. 100 feet per second is good.
+-229.0|Armstrong|Going to check my attitude control. Attitude control is good
+-229.0|Duke|Eagle, you're looking great. Coming up 9 minutes.
+-215.0|Armstrong|Manual attitude control is good.
+-212.0|Duke|Roger. Copy. Eagle, Houston. You're Go for landing. Over.
+-207.0|Armstrong|Okay. 3000 at 70.
+-203.0|Aldrin|Roger. Understand. Go for landing. 3000 feet.
+-201.0|Duke|Copy.
+-201.0|Aldrin|Program Alarm. 1201
+-196.0|Armstrong|1201. Okay, 2000 at 50.
+-195.0|Duke|Roger. 1201 alarm. We're Go. Same type. We're Go.
+-189.0|Aldrin|2000 feet. 2000 feet.
+-188.0|Armstrong|Give me an LPD.
+-185.0|Duke|Roger.
+-183.0|Armstrong|47. That's not a bad looking area. Okay. 1000 at 30 is good.
+-179.6|Armstrong|What's LPD?
+-179.0|Duke|Eagle, looking great. You're Go. Roger. 1202. We copy it.
+-159.0|Aldrin|35 degrees. 35 degrees. 750. Coming down at 23.
+-153.0|Armstrong|Okay.
+-153.0|Aldrin|700 feet, 21 down, 33 degrees.
+-150.0|Armstrong|Pretty rocky area.
+-149.0|Aldrin|600 feet, down at 19.
+-145.0|Armstrong|I'm going to...
+-144.0|Aldrin|540 feet, down at... 30. Down at 15.
+-134.0|Aldrin|Okay, 400 feet, down at 9. 58 forward.
+-128.0|Armstrong|No problem.
+-127.0|Aldrin|350 feet, down at 4.
+-125.0|Aldrin|330, three and a half down.
+-118.0|Aldrin|Okay, you're pegged on horizontal velocity.
+-114.0|Aldrin|300 feet, down 3 1/2, 47 forward. Slow it up.
+-108.0|Aldrin|1 1/2 down. Ease her down. 270.
+-102.0|Armstrong|Okay, how's the fuel?
+-100.0|Aldrin|Eight percent.
+-98.0|Armstrong|Okay. Here's a...Looks like a good area here.
+-96.0|Aldrin|I got the shadow out there.
+-93.0|Aldrin|250, down at 2 1/2, 19 forward.
+-87.0|Aldrin|Altitude velocity lights.
+-84.0|Aldrin|3 1/2 down, 220 feet, 13 forward.
+-77.0|Aldrin|11 forward. Coming down nicely.
+-76.0|Aldrin|200 feet, 4 1/2 down.
+-75.0|Armstrong|Gonna be right over that crater.
+-74.0|Aldrin|5 1/2 down.
+-71.0|Armstrong|I got a good spot.
+-69.0|Aldrin|160 feet, 6 1/2 down.
+-67.0|Aldrin|5 1/2 down, 9 forward. You're looking good.
+-60.0|Aldrin|120 feet.
+-55.0|Aldrin|100 feet, 3 1/2 down, 9 forward. Five percent. Quantity light.
+-46.0|Aldrin|Okay. 75 feet. And it's looking good. Down a half, 6 forward.
+-38.0|Duke|60 seconds.
+-36.0|Aldrin|Light's on.
+-32.0|Aldrin|60 feet, down 2 1/2. 2 forward. 2 forward. That's good.
+-23.0|Aldrin|40 feet, down 2 1/2. Picking up some dust.
+-19.0|Aldrin|30 feet, 2 1/2 down. shadow.
+-15.0|Aldrin|4 forward. 4 forward. Drifting to the right a little.
+-10.7|Aldrin|20 feet, down a half.
+-9.0|Duke|30 seconds.
+-8.0|Aldrin|Drifting forward just a little bit; that's good.
+0.0|Aldrin|Contact Light.
+3.0|Armstrong|Shutdown
+4.0|Aldrin|Okay. Engine Stop.
+5.0|Aldrin|ACA out of Detent.
+6.0|Armstrong|Out of Detent. Auto.
+7.0|Aldrin|Mode Control, both Auto. Descent Engine Command Override, Off.
+12.6|Aldrin|Engine Arm, Off. 413 is in.
+17.0|Duke|We copy you down, Eagle.
+19.5|Armstrong|Engine arm is off.
+22.6|Armstrong|Houston, Tranquility Base here.
+24.9|Armstrong|The Eagle has landed.
+*apollo12|-3.01279|-23.4219|1969-11-19T06:54:35|110:32:35|https://apollojournals.org/alsj/a12/a12a.1101705.mp3|93ea5837e07b885a98cc3a6ac284299c997b69330b090d2d5deb3f7462e3ebc3|1127.5|-285
++-320:24500 -285:19400 -278:18600 -232:12000 -220:10000 -205:7300 -179:3500 -160:2000 -153:1800 -140:1200 -133:1000 -117:530 -112:471 -108:426 -99:330 -92:300 -84:257 -78:240 -70:200 -63:190 -58:180 -52:130 -46:120 -40:96 -31:50 -25:42 -15:32 -6:18 0:5.6 2:0|-320:49000 -285:33000 -232:14500 -205:8000 -179:4600 -160:3000 -140:1850 -117:1000 -99:560 -84:330 -70:200 -52:90 -40:45 -25:14 -6:2 0:0.5 2:0
+-285.0|Bean|Okay, Pete. Seven minutes;
+-283.5|Bean|1153 means you're about 30 feet per second - Wait a minute, let's...Go ahead and go for 7:30.
+-278.0|Conrad|Okay. We're out of 19,000 feet;
+-276.1|Conrad|I've got some kind of a horizon out there;
+-273.6|Conrad|I've got some craters, too, but I don't know where I am, yet.
+-270.0|Bean|7:30.
+-267.0|Conrad|Let's smoke over the numbers at 7:30.
+-266.0|Bean|Okay. 7:30, 1153, not too bad, minus 135.
+-262.3|Bean|We're descending a little faster than normal, and we're a little bit low.
+-253.0|Bean|Everything looks good.
+-251.0|Conrad|160 feet a second, huh?
+-248.0|Bean|Okay. 23. We'll be there in a minute.
+-247.0|Conrad|In a minute. Number.
+-244.0|Bean|Camera's running.
+-237.0|Carr|Intrepid, Houston. You're looking good at 8.
+-232.0|Bean|Okay;
+-231.6|Bean|passing 12,000 feet, according to our tapemeter, Houston.
+-227.0|Carr|Roger.
+-222.0|Bean|Spring-loaded to go grab that Surveyor.
+-220.0|Conrad|You're out at 10,000 feet. Hook up your lanyard.
+-218.0|Bean|Okay.
+-217.0|Conrad|Standing by for P64.
+-213.0|Bean|Okay.
+-212.0|Conrad|I'm trying to cheat and look out there.
+-208.5|Conrad|I think I see my crater.
+-206.0|Conrad|I'm not sure.
+-205.0|Bean|Coming through 7. P64. P64, Pete.
+-201.0|Conrad|P64.
+-201.0|Bean|Pitching over
+-200.0|Conrad|That's it; there's LPD.
+-198.0|Carr|Roger. Copy P64.
+-197.0|Bean|Okay, there's 6000 update.
+-195.0|Conrad|Hey, there it is! There it is! Son-of-a-Gun!
+-192.2|Conrad|Right down the middle of the road!!!
+-190.0|Bean|Outstanding! 42 degrees, Pete.
+-188.0|Conrad|Hey, it's targeted right...
+-187.0|Bean|42.
+-187.0|Conrad|For the center of the crater!
+-186.0|Bean|Look out there.
+-185.0|Conrad|I can't believe it!
+-183.0|Bean|Amazing!! Fantastic! 42 degrees, babe.
+-180.0|Conrad|Just keep talking.
+-179.0|Bean|Guide it in. 42; we're passing 3500.
+-176.6|Bean|Coming down at about 99 feet a second. You're looking good.
+-172.8|Bean|Got 15 percent fuel ; I'll reset my watch.
+-170.0|Carr|Intrepid, Houston. Go for landing.
+-168.0|Conrad|Okay; I'm going to click over one.
+-166.6|Conrad|I just want LPD to the right a little.
+-165.0|Bean|Roger.
+-164.0|Conrad|Okay. Roger.
+-163.0|Bean|40 degrees, LPD, Pete; 40 degrees.
+-162.0|Conrad|That's so fantastic, I can't believe it!
+-160.0|Bean|You're at 2000 feet.
+-158.0|Conrad|How far?
+-157.0|Bean|The boys on the ground do okay. 1800 feet up, 39 degrees;
+-152.7|Bean|you got 94 seconds of LPD time left.
+-150.0|Conrad|Okay. I want to move forward a little bit.
+-147.0|Bean|38. 38 degrees. 36 degrees; you're 1200 feet, Pete.
+-141.6|Bean|A thousand feet coming down at 30. You're looking good.
+-135.8|Bean|Got 14 percent fuel. Looks good out there, babe. Looks good!
+-129.5|Bean|32 degrees. You're at 800 feet. 33 degrees.
+-125.0|Bean|You're at 680 feet. 33 degrees, 600 feet. Antenna's okay.
+-119.0|Conrad|Okay.
+-117.0|Bean|35 degrees; you're 530 feet, Pete. 530, 471. You're all right!
+-111.4|Bean|426.
+-108.0|Conrad|I got it.
+-107.0|Bean|400. You're in P66, Pete.
+-104.0|Conrad|Right.
+-103.0|Bean|P66. Okay.
+-100.0|Conrad|Yeah. I got to get over to my right.
+-99.0|Bean|You're at 330 feet, coming down at 4.
+-98.0|Conrad|Yeah.
+-97.0|Bean|You got 11 percent. Got loads of gas.
+-93.6|Bean|300 feet, coming down at 5.
+-90.0|Conrad|Gosh, I went by it.
+-89.0|Bean|Hey! Look at that crater; right where it's supposed to be!
+-84.8|Bean|Hey; you're beautiful. Ten percent.
+-82.3|Bean|257 feet, coming down at 5; 240 coming down at 5.
+-78.7|Bean|Hey, you're really maneuvering around.
+-76.0|Conrad|Yeah.
+-74.0|Bean|Come on down, Pete.
+-73.0|Conrad|Okay.
+-72.0|Bean|Ten percent fuel. 200 feet; coming down at 3.
+-67.9|Bean|need to come on down.
+-66.0|Conrad|Okay.
+-64.0|Bean|190 feet. Come on down. 180 feet; 9 percent.
+-60.1|Bean|You're looking good. Going to get some dust before long.
+-55.2|Bean|130 feet; 124 feet, Pete. 120 feet, coming down at 6.
+-50.5|Bean|You got 9 percent, 8 percent. You're looking okay.
+-46.1|Bean|96 feet, coming down at 6. Slow down the descent rate!
+-41.4|Bean|80 feet. 80 feet, coming down at 4. You're looking good.
+-36.5|Bean|70 feet; looking real good. 63 feet.
+-33.3|Bean|60 feet, coming down at 3.
+-31.0|Bean|50 feet, coming down; watch for the dust.
+-29.0|Conrad|Yeah.
+-28.0|Bean|46.
+-26.0|Carr|Low level.
+-25.0|Bean|42 feet. Coming down at 3. Coming down at 2. Okay.
+-21.3|Bean|Start the clock. 42 feet, coming down at 2.
+-18.1|Bean|40, coming down at 2. Looking good; watch the dust.
+-14.3|Bean|31, 32, 30 feet. Coming down at 2, Pete;
+-11.3|Bean|you got plenty of gas, plenty of gas, babe. Hang in there.
+-7.0|Carr|30 seconds.
+-6.0|Bean|18 feet, coming down at 2. He's got it made! Come on in there.
+-0.7|Bean|24 feet.
+0.0|Bean|Contact Light.
+1.0|Carr|Roger. Copy Contact.
+5.0|Bean|Pro!
+6.0|Conrad|Yeah, Pro.
+8.0|Bean|Okay. Engine Arm, Off.
+9.0|Conrad|Okay.
+10.0|Bean|I'll cycle the valves;
+11.2|Bean|you got your Descent Engine Command Override, Off?
+14.0|Conrad|Yeah.
+15.0|Bean|Okey-dokey. I'll cycle the main shutoff valve.
+17.0|Conrad|Okay.
+18.0|Bean|Bus B, Closed. You get both Regs pushed, babe.
+22.0|Conrad|The Regs are closed.
+23.0|Bean|Good landing, Pete! Outstanding, man!
+*apollo14|-3.64589|-17.47194|1971-02-05T09:18:11|108:15:11|https://apollojournals.org/alsj/a14/a14a_1075837.mp3|5b5203c3dddda24b59a0cc39fe168c7c56ad1fb779bc92fdb0d126b20179a42e|991.6|-285
++-320:18500 -288:14000 -260:10600 -238:7600 -206:3000 -194:2000 -180:1500 -166:1000 -144:550 -134:500 -122:340 -112:200 -93:170 -70:170 -55:150 -42:110 -28:90 -15:50 -10:40 -7:20 -3:10 0:5.6 2:0|-320:41000 -285:25500 -260:15500 -238:9000 -206:4600 -194:3600 -180:2700 -166:2050 -144:1300 -122:760 -112:600 -93:390 -70:230 -55:130 -42:65 -28:26 -10:5 0:0.5 2:0
+-285.0|Haise|Antares, Houston. You're Go at 8.
+-281.0|Mitchell|Roger. Okay; AGS. looks good, Al. I'm starting the camera.
+-247.0|Shepard|10 seconds to go. four.
+-238.0|Mitchell|Okay, there's pitchover.
+-237.0|Shepard|64 and we have pitchover, Houston.
+-236.0|Mitchell|There's PRO...
+-235.0|Haise|Roger, Al.
+-234.0|Shepard|There's Cone Crater.
+-232.0|Mitchell|And there it is.
+-231.0|Shepard|Right on the money!
+-230.0|Mitchell|That's it. Right on the money.
+-229.0|Shepard|What's the LPD, babe?
+-228.0|Mitchell|LPD, 41.
+-226.0|Shepard|Okay. Fat. Fat as a goose.
+-222.0|Mitchell|41.
+-221.0|Shepard|Beautiful!
+-219.0|Mitchell|Right out the window, just like it should to be.
+-217.0|Shepard|Outstanding!
+-216.0|Mitchell|Great.
+-214.0|Haise|Okay, Antares; Houston. You're go for landing.
+-211.0|Mitchell|Okay. Here we go.
+-209.0|Shepard|Thank you, sir.
+-207.0|Mitchell|3000.
+-205.0|Mitchell|Okay, you're out at 3000, Al; 75 feet a second.
+-201.0|Shepard|Okay, that LPD is real good.
+-197.0|Mitchell|Houston, I'm on AFT.
+-195.0|Haise|Roger, Ed.
+-194.0|Mitchell|Okay, 2000; 48 feet...
+-192.0|Shepard|One click left.
+-190.0|Mitchell|Coming down a little fast.
+-189.0|Shepard|One click left.
+-188.0|Mitchell|2000; 60 feet a second, a little bit fast, but not bad.
+-184.0|Shepard|Okay. Outstanding!
+-180.0|Mitchell|Okay. 1500. A little fast; not bad. Holding in well.
+-175.3|Mitchell|LPD's 40, Al.
+-170.0|Shepard|Okay.
+-168.0|Mitchell|Coming through a 1000 feet; 27 feet, right on schedule.
+-163.0|Mitchell|Right on schedule, now.
+-159.0|Mitchell|Going by Cone Crater right outside to my right.
+-156.0|Shepard|Okay, the best spot is a little south of track, about halfway between Triplet and Doublet.
+-149.6|Shepard|Little south of track.
+-148.0|Mitchell|Okay.
+-147.0|Shepard|About 60 meters ; that's where we're going.
+-146.0|Mitchell|It looks good from here. Looks good from here. Okay, Al;
+-140.9|Mitchell|you're through 550 feet.
+-137.0|Shepard|Okay.
+-135.0|Mitchell|16 feet per second, 500 feet, 15 feet per second.
+-130.5|Mitchell|It looks good. Your fuel is good at 10 percent.
+-126.0|Shepard|Let's take it over and move up a little.
+-124.0|Mitchell|Okay. I think so; you're through 340 feet.
+-121.0|Shepard|Att Hold.
+-120.0|Mitchell|Okay. Okay; I'd give it a few clicks.
+-116.6|Mitchell|You're through 200 feet, 5 feet...
+-112.0|Shepard|Go level.
+-112.0|Mitchell|Per second. That looks good.
+-107.0|Shepard|Go level here.
+-105.0|Mitchell|Nine percent fuel, looks great.
+-102.2|Mitchell|Okay, you look like you're going right over the middle of Triplet.
+-93.0|Mitchell|You're 170 feet, Al; 2 feet per second down; 8 percent fuel.
+-89.2|Mitchell|You're looking good.
+-88.0|Shepard|Okay, babe.
+-87.0|Mitchell|170 feet and holding. About 1 foot per second down.
+-83.5|Mitchell|You want to speed it up a little bit.
+-81.0|Shepard|Okay, I'm going to move forward a little.
+-79.0|Mitchell|Okay.
+-70.0|Mitchell|Seven percent fuel. Okay, you're still at 170 feet indicated.
+-65.0|Shepard|Starting down.
+-63.0|Mitchell|Okay, you can move on forward.
+-60.7|Mitchell|You're just barely crossing North Triplet.
+-57.4|Mitchell|Barely crossing North Triplet. Six percent fuel;
+-53.7|Mitchell|okay, 150 feet. There's Descent Quantity light.
+-50.0|Shepard|Okay.
+-46.0|Haise|Low level.
+-44.0|Shepard|All right.
+-43.0|Mitchell|If you could land over here; there's some dust, Al; 110 feet.
+-39.1|Mitchell|Three feet per second down. You're looking great.
+-36.0|Mitchell|Six percent; there's good dust. You're on your own..
+-30.0|Shepard|Starting down, starting down.
+-28.0|Mitchell|Okay. It says 90 feet, 4 feet per second;
+-24.3|Mitchell|5 feet per second, down.
+-22.0|Shepard|Okay.
+-21.0|Mitchell|Going down; looking great.
+-19.0|Haise|60 seconds.
+-18.0|Shepard|We're in good shape.
+-16.0|Mitchell|Okay. 50 feet down, 50 feet.
+-13.0|Shepard|We're in good shape, troops.
+-12.0|Mitchell|3 feet per second, 40 feet ; 3 feet per second, 30;
+-6.7|Mitchell|3 feet per second, looking great, 20 feet;
+-2.3|Mitchell|10, 3 feet per second.
+0.0|Mitchell|Contact, Al.
+1.0|Shepard|Stop. Great, Pro, Auto, Auto.
+7.0|Mitchell|We're on the surface.
+8.0|Shepard|Okay, we made a good landing.
+12.0|Haise|Roger, Antares.
+*apollo15|26.13239|3.6333|1971-07-30T22:16:29|104:42:29|https://apollojournals.org/alsj/a15/a15a1042610.mp3|1777f12797ac184302ceb304057b5be3ea6ed1df7e0b512504e513ee69631678|1039.8|-285
++-320:26500 -285:21500 -255:17000 -225:12500 -191:8000 -177:7000 -162:5000 -153:4000 -143:3000 -128:2000 -118:1800 -106:1000 -102:900 -100:800 -96:700 -91:600 -87:500 -81:400 -74:300 -67:250 -61:200 -58:150 -53:120 -48:100 -43:80 -38:60 -35:50 -31:40 -27:30 -24:25 -17:20 -15:15 -7:10 -2:8 0:5.6 1:0|-320:43000 -285:28500 -255:18200 -225:10500 -191:5800 -177:4500 -162:3300 -143:2100 -128:1450 -106:760 -91:420 -81:270 -67:135 -53:55 -43:28 -31:12 -17:4 0:0.5 1:0
+-283.0|Scott|Okay.
+-282.0|Irwin|Oxidizer, good.
+-281.0|Scott|Okay. check the manual.
+-274.0|Scott|No flags. Looks good.
+-261.0|Mitchell|Falcon, Houston. Descent 1.
+-255.0|Scott|Roger. Descent 1, and looks like P64 at 9:23.
+-250.0|Mitchell|Roger.
+-231.0|Irwin|Good at eight Mark. Good.
+-192.0|Mitchell|Falcon, Houston.
+-191.8|Mitchell|We expect you may be a little south of the site, maybe...
+-191.0|Irwin|Okay. Coming up on 8000.
+-190.0|Mitchell|3000 feet.
+-185.0|Scott|Okay.
+-177.0|Irwin|7000 feet. P64!
+-173.0|Scott|Okay.
+-172.0|Irwin|We have LPD.
+-169.0|Scott|LPD. Coming right.
+-164.0|Irwin|Four-zero
+-162.0|Irwin|5000 feet. 39. 39. 38. 39.
+-153.0|Irwin|4000 feet. 40. 41. 45. 47. 52.
+-143.0|Irwin|3000 feet. 52. 52. 51. 50. 47. 47.
+-128.0|Irwin|2000 feet. 42.
+-123.0|Scott|Okay. I got a good spot.
+-121.0|Irwin|Good. 42. 43.
+-118.0|Irwin|1800 feet.
+-117.0|Mitchell|Falcon, Houston. You're Go for landing.
+-116.0|Irwin|44. 45.
+-113.0|Scott|Rog. Go for landing.
+-110.0|Irwin|44. 45.
+-106.0|Irwin|1000 feet. 45.
+-102.0|Irwin|900. 45.
+-100.0|Irwin|800. 45.
+-96.0|Irwin|700. 46.
+-91.0|Irwin|600. 48.
+-87.0|Irwin|500. 49. Minus 17. Minus 15.
+-81.0|Irwin|400 at minus 14. You've got P66.
+-76.0|Scott|Okay.
+-74.0|Irwin|300 feet. Minus 11. Minus 11.
+-67.0|Irwin|250. Minus 11; 9 percent fuel.
+-61.0|Irwin|You're 200. Minus 11.
+-58.0|Irwin|150. Minus 7. Minus 6.
+-53.0|Irwin|120 feet. Minus 6.
+-50.0|Scott|Okay. I've got some dust.
+-49.0|Irwin|Minus 5; 100 feet at 5; nine percent fuel; minus 5.
+-43.0|Irwin|80 at 5. Minus 3.
+-38.0|Irwin|60 at 3.
+-35.0|Irwin|50 at 3. Cross-pointers look good.
+-31.0|Irwin|40 at 3.
+-27.0|Irwin|30; 3.
+-24.0|Irwin|25; 2; seven percent fuel.
+-17.0|Irwin|20 at 1.
+-15.0|Irwin|15 at 1. Minus 1, minus 1; six percent fuel.
+-7.0|Irwin|10 feet. Minus 1.
+-2.0|Irwin|8 feet. Minus 1.
+0.0|Irwin|Contact. Bam!
+7.0|Scott|Okay, Houston. The Falcon is on the Plain at Hadley.
+11.0|Mitchell|Roger, Roger, Falcon.
+19.0|Irwin|No denying that. We had contact.
+*apollo16|-8.97344|15.50101|1972-04-21T02:23:36|104:29:36|https://apollojournals.org/alsj/a16/a16a1042126.mp3|87224ed5662e79e8e87981ab481598de1c29603f2d72736fedb9722d5a3e216e|497.1|-285
++-320:28500 -285:24300 -254:21000 -220:16000 -186:12000 -161:7200 -140:4000 -136:3900 -126:3000 -112:2000 -100:1400 -94:1000 -86:800 -72:500 -64:300 -50:200 -43:130 -28:80 -19:50 -12:22 -5:9 0:5.6 1.5:0|-320:49000 -285:32500 -254:21500 -220:13000 -186:7900 -161:5200 -140:3350 -126:2450 -112:1700 -100:1200 -86:700 -72:380 -64:260 -50:130 -43:80 -28:26 -19:10 0:0.5 1.5:0
+-282.0|Young|Throttle down. Right on time.
+-276.0|Irwin|Roger.
+-275.0|Duke|It was right on time, wasn't it?
+-273.0|Young|Yep.
+-271.0|Duke|How are you reading, Jim?
+-269.0|Irwin|Loud and clear.
+-265.0|Duke|Okay. You were clipping a little bit, John.
+-263.0|Young|Okay.
+-254.0|Duke|21,000 Coming up on 8 minutes.
+-251.0|Irwin|Orion, you're Go at 8.
+-249.0|Young|I can see the landing site from here, Charlie.
+-248.0|Duke|Amazing. Okay. Go at 8. John's got a visual.
+-243.0|Irwin|We copy.
+-242.0|Duke|130. We're right on, John. Right back on profile.
+-237.5|Duke|How does it look, to you?
+-226.0|Young|We're right in there.
+-224.0|Duke|Okay, standing by to update the AGS.
+-220.7|Duke|Had a little roll steering here.
+-217.0|Irwin|Monitor Descent 1.
+-213.0|Young|Roger. Descent 1.
+-207.0|Duke|Okay, Jim. We got about a 3-degree roll command in.
+-204.0|Irwin|Roger.
+-200.0|Duke|Okay.
+-199.4|Duke|Enter, 360, minus 0172, 0 Enter, 367 is coming up, and I'm starting the clock...
+-189.3|Duke|I mean the camera.
+-187.0|Irwin|Go at 9.
+-186.0|Duke|Okay. We're out of 12,000, John. Go at 9.
+-180.8|Duke|Coming down at 182, a little steep.
+-176.3|Duke|Okay, we're going to be right on.
+-172.1|Duke|It's just about right on, maybe 10 feet. 10,000 feet.
+-165.3|Duke|Stand by. Okay, P64, at 8200. Pro.
+-161.0|Young|Pitchover.
+-160.0|Duke|Pitchover. Hey, there it is. Gator, Lone Star. Right on!
+-156.0|Young|Call me the things, Charlie.
+-155.0|Duke|Okay. 40...38 degrees.
+-154.0|Young|Okay.
+-153.0|Duke|Palmetto and Dot; North Ray.
+-150.0|Young|Okay.
+-148.0|Duke|Looks like we're going to be able to make it, John.
+-145.7|Duke|There's not too many blocks up there.
+-144.0|Irwin|Orion, you're Go for landing.
+-140.0|Duke|Okay, 4000 feet...
+-139.0|Young|Okay. Go for landing.
+-137.0|Duke|42 LPD. Okay, 3900 feet.
+-136.0|Young|Okay. Two to the south, Charlie.
+-130.0|Duke|Okay. It's in. Okay, 42...41 LPD. 3000 feet on profile.
+-125.0|Young|Okay. There's...We're coming right down.
+-121.4|Young|It's going to be a little past.
+-117.0|Duke|41 LPD.
+-114.0|Young|Okay. A little more to the left.
+-113.0|Duke|2000 feet; 60. On profile.
+-112.0|Young|Okay.
+-105.0|Duke|Okay, 42 LPD. Couple of more in.
+-100.0|Duke|1400 feet, 44 down. Looking good. Okay, out of a 1000 feet.
+-92.3|Duke|Right on profile. 54 LPD; dropping out the bottom now.
+-85.3|Duke|800 feet, 30 down.
+-83.0|Young|Okay, Houston. We're going to be just a little long...
+-81.0|Irwin|Roger.
+-80.0|Young|But we're just now abeam of Double Spot.
+-74.0|Irwin|Copy.
+-72.0|Duke|Okay, 23. 22 down at 500 feet.
+-71.0|Young|Okay.
+-67.0|Duke|Some big blocks over here to the left, John.
+-64.4|Duke|Okay, 300 feet, 15 down.
+-63.0|Young|Okay. Okay. take over, Charlie.
+-57.0|Duke|Okay. Okay, fuel is good: 10 percent. There comes the shadow.
+-51.0|Duke|Okay, 200 feet, 11 down. Give me a couple of clicks up.
+-44.0|Duke|Okay, 5 down at 130 feet, 2 forward.
+-42.0|Young|Okay.
+-37.0|Duke|Drifting. Okay, looking good.
+-34.3|Duke|Perfect place over here, John, a couple of big boulders.
+-29.1|Duke|Not too bad.
+-28.0|Duke|Okay, 80 feet, down at 3. Looking super. There's dust.
+-22.6|Duke|Okay, down at 3. 50 feet, down at 4. Give me one click up.
+-16.7|Duke|You're backing up slightly.
+-14.0|Duke|Okay, 2 down. Stand by for contact. Come on, let her down.
+-7.5|Duke|You leveled off. Let her on down. Okay, 7... 6 percent.
+-1.2|Duke|Plenty fat.
+0.0|Duke|Contact! Stop. Boom.
+4.0|Duke|Pro. Engine Arm. Wow!!! man! Look at that!
+7.0|Young|Pro. Engine Arm. Descent Engine Command Override.
+10.0|Duke|Okay, 413. It's in. Check the APS.
+16.0|Young|Well, we don't have to walk far to pick up rocks, Houston.
+19.9|Young|We're among them!
+21.0|Duke|Open, close, open, close.
+24.0|Duke|Old Orion is finally here, Houston. Fantastic!
+*apollo17|20.19106|30.77223|1972-12-11T19:54:58|113:01:58|https://apollojournals.org/alsj/a17/a17a_1124856_to_1130348.mp3|31f0d9116eb7e1874f99a18e773dfaec6dc9eb810041962a913dcc486595cde3|776.2|-285
++-320:26500 -285:22300 -248:19000 -215:14500 -183:11000 -167:9000 -157:7250 -147:5400 -139:4150 -134:3550 -127:3000 -119:2500 -113:2000 -106:1500 -98:1000 -86:500 -80:400 -76:300 -60:200 -50:110 -39:90 -33:80 -26:60 -20:40 -13:25 -9:20 -4:10 0:5.6 3.5:0|-320:44000 -285:30000 -248:18500 -215:11800 -183:7600 -160:5000 -139:3200 -119:1950 -106:1300 -98:950 -86:560 -76:350 -60:150 -50:85 -39:45 -26:14 -13:3 0:0.5 3.5:0
+-284.0|Cernan|Okay, watch the throttle, now. Here it comes.
+-277.0|LM Crew|Throttle down
+-276.0|Cernan|At 27; computer likes it.
+-273.0|Schmitt|Beautiful.
+-272.0|Fullerton|Roger.
+-269.0|Schmitt|Okay, 07:30, 63.
+-267.0|Cernan|Okay, 1:45 to pitchover, Jack.
+-265.0|Schmitt|Okay, 63's your angle
+-263.0|Cernan|About 56 now.
+-258.0|Schmitt|Okay, that's getting closer.
+-256.0|Schmitt|H-dot and H agree. Standing by for the camera.
+-248.0|Cernan|19K, Houston. We're Go coming up on 8.
+-243.0|Schmitt|Okay. The old camera's on, Gordy. Believe it or not.
+-240.0|Fullerton|How about that. You're Go at 8. Monitor fuel, 2.
+-235.0|Schmitt|Fuel 2: 27. That's good.
+-229.0|Cernan|Come on, baby.
+-225.0|Schmitt|Okay, at 08:30, Geno.
+-221.0|Cernan|Okay, I got the South Massif.
+-219.0|Schmitt|Okay, update the AGS, Houston? Yes.
+-212.0|Fullerton|That's affirmative; update the AGS.
+-203.0|Cernan|Okay, Gordo, I've got Nansen; I've got Lara;
+-199.4|Cernan|and I've got the Scarp.
+-197.5|Cernan|Oh, man, we're level with the top of the Massifs, now.
+-193.0|Fullerton|Roger.
+-191.0|Schmitt|Okay; 151, 1510 entered.
+-186.0|Cernan|Okay, Jack...
+-185.0|Fullerton|Challenger. You're Go at 9.
+-183.0|Cernan|Pitchover is at 24 ; 24 on pitchover.
+-180.0|Cernan|Okay, Gordo, we're out of 11,000 at 9.
+-177.0|Schmitt|Okay, stand by for pitchover.
+-174.0|Cernan|Oh, are we coming in. Oh, baby.
+-167.0|Schmitt|Okay; through 9000.
+-166.0|Cernan|Stand by for pitchover, Jack.
+-164.0|Schmitt|8000.
+-163.0|Cernan|I'll need the Pro.
+-162.0|Schmitt|I'll give it to you.
+-160.0|Cernan|Pitchover.
+-159.0|Schmitt|There it is! Proceeded.
+-157.0|Cernan|And there it is, Houston. There's Camelot!
+-156.0|Schmitt|Wow!
+-155.0|Cernan|Right on target.
+-154.0|Schmitt|I see it.
+-153.0|Cernan|We got them all.
+-152.0|Schmitt|42 degrees, 37 degrees through 5500. 38 degrees...
+-146.0|Fullerton|Challenger, you're Go for landing.
+-144.0|Schmitt|5000 feet; 42 degrees through 4000; 47 now;
+-140.1|Schmitt|47 degrees through 3500; 49 degrees. 3000 feet; 53 degrees.
+-124.0|Cernan|Okay, I've got Barjea; I've got Poppie; I've got the Triangle.
+-119.0|Schmitt|At 2500 feet, 52 degrees. H-dot is good.
+-115.2|Schmitt|At 2000, H-dot is good. Fuel is good.
+-111.7|Schmitt|1500 feet, 54 degrees, Gene. Approaching a thousand.
+-106.8|Schmitt|Approaching a thousand feet; 57 degrees.
+-103.0|Schmitt|Okay, you're through a thousand, and I'm taking...Radar altitude and PGNS altitudes agree.
+-94.5|Schmitt|You're through 800 feet. H-dot's a little high.
+-90.0|Cernan|Okay; I don't need the numbers any more.
+-86.0|Schmitt|Okay, you're 31 feet per second, going down through 500.
+-82.1|Schmitt|25 feet per second through 400. That's a little high, Geno.
+-78.0|Cernan|Okay.
+-76.0|Schmitt|300 feet, 15 feet per second. A little high.
+-72.0|Schmitt|H-dot's a little high.
+-67.0|Cernan|Okay. I've got P66.
+-63.0|Schmitt|Okay; 9 feet per second down at 200. Going down at 5.
+-56.9|Schmitt|Going down at 5. Going down at 10 ; cut the H-dot.
+-51.2|Schmitt|The fuel's good. 110 feet. Stand by for some dust.
+-45.4|Schmitt|Little forward, Gene.
+-43.0|Schmitt|Moving forward a little. 90 feet. Little forward velocity.
+-35.3|Schmitt|80 feet; going down at 3. Getting a little dust.
+-29.0|Schmitt|We're at 60 feet; going down about 2. Very little dust.
+-21.7|Schmitt|Very little dust, 40 feet, going down at 3.
+-16.0|Cernan|Stand by for touchdown.
+-15.0|Schmitt|Stand by. 25 feet, down at 2. Fuel's good. 20 feet.
+-10.4|Schmitt|Going down at 2. 10 feet. 10 feet.
+0.0|Schmitt|Contact.
+5.0|Schmitt|Stop, push. Engine stop; Engine Arm; Proceed;
+8.5|Schmitt|Command Override, Off; Mode Control, Att Hold; PGNS, Auto.
+13.0|Cernan|Okay, Houston. The Challenger has landed!
+17.0|Fullerton|Roger, Challenger. That's super.
+19.0|Schmitt|Okay, Parker valves...
+*perseverance|18.444627|77.450886|2021-02-18T20:43:49|20:43:49|https://images-assets.nasa.gov/video/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars~mobile.mp4|0afd63dc5e38fc062df209f6e9b6d252e39b98ffb8607d136495f64588baef0f|186.4|-186
+-186.4|Swati Mohan|We are starting the straighten up and fly right maneuver,
+-183.0|Swati Mohan|where the spacecraft will jettison the entry balance masses in preparation for parachute deploy,
+-178.2|Swati Mohan|and to roll over to give the radar a better look at the ground.
+-172.0|Landing team|... indicates chute deploy.
+-168.6|Swati Mohan|The navigation has confirmed that the parachute has deployed,
+-165.5|Swati Mohan|and we are seeing significant deceleration in the velocity.
+-161.9|Swati Mohan|Our current velocity is 450 meters per second, at an altitude of about 12 kilometers from the surface of Mars.
+-153.1|Landing team|Heat shield sep.
+-151.5|Swati Mohan|Perseverance is now slowed to subsonic speeds, and the heat shield has been separated.
+-146.8|Swati Mohan|This allows both the radar and the cameras to get their first look at the surface.
+-141.8|Swati Mohan|Current velocity is 145 meters per second, at an altitude of about nine and a half kilometers above the surface.
+-118.4|Landing team|Nav filter converged. Velocity solution 3.3 meters per second. Altitude 7.4 kilometers.
+-112.1|Swati Mohan|Now has radar lock on the ground.
+-110.3|Swati Mohan|Current velocity is about 100 meters per second, 6.6 kilometers off the surface.
+-100.2|Swati Mohan|Perseverance is continuing to descend on the parachute.
+-97.3|Swati Mohan|We are coming up on the initialization of terrain relative navigation, and subsequently the priming of the landing engines.
+-89.5|Swati Mohan|Our current velocity is about 90 meters per second, at an altitude of 4.2 kilometers.
+-77.4|Swati Mohan|We have confirmation that the lander vision system has produced a valid solution, and part of terrain relative navigation.
+-68.7|Swati Mohan|We have priming of the landing engines.
+-60.3|Landing team|Back shell sep.
+-59.2|Swati Mohan|Current velocity is 83 meters per second, at about 2.6 kilometers from the surface of Mars.
+-52.8|Swati Mohan|We have confirmation that the back shell has separated. We are currently performing the divert maneuver.
+-47.2|Swati Mohan|Current velocity is about 75 meters per second, at an altitude of about a kilometer off the surface of Mars.
+-37.1|Swati Mohan|We have completed our terrain relative navigation.
+-33.8|Swati Mohan|Current speed is about 30 meters per second. Altitude of about 300 meters off the surface of Mars.
+-24.7|Swati Mohan|We have started our constant velocity accordion, which means we are about to conduct the sky crane maneuver.
+-13.9|Swati Mohan|Sky crane maneuver has started. About 20 meters off the surface.
+1.0|Landing team|Tango Delta.
+2.6|Swati Mohan|Touchdown confirmed! Perseverance safely on the surface of Mars,
+8.0|Swati Mohan|ready to begin seeking the signs of past life.

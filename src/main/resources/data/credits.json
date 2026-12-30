@@ -1,0 +1,322 @@
+{
+ "thanks": [
+  "Everything here stands on the work of the people who built, launched and flew the spacecraft, and who made their data free for everybody. Thank you.",
+  "This is an independent demo. NASA, JPL, ESA, USGS and the others named here did not make it, check it or endorse it."
+ ],
+ "honest": [
+  [
+   "Measured",
+   "Photos, surface maps, sizes, masses, the stars, the orbits that JPL publishes, and the ground where people landed on the Moon and Perseverance on Mars."
+  ],
+  [
+   "Calculated",
+   "Where everything is at a given moment, sunlight, shadows and eclipses. The planets are within about 0.2 degrees of JPL Horizons between 2000 and 2030. The moons were fitted to Horizons from 1990 to 2049: 406 of 460 are typically within 5 degrees there, and for five small ones the place is only a guess. The asteroids follow plain ellipses, so the ones that pass close to a planet are less exact. Long before or after, moons and asteroids drift away from their true places."
+  ],
+  [
+   "Drawn by us",
+   "The colors of Saturn, Uranus and Neptune, the fine lines in Saturn's rings, the boiling of the Sun, and every world without a map: it is a plain ball. Far worlds get as much light as near ones, or you would see nothing."
+  ],
+  [
+   "The life of the Sun",
+   "Age, width, brightness, heat and mass come from the MIST star models, scaled by a few percent so that the Sun of today fits. Other models differ, for example in whether the Earth escapes. The times say how far away an age is, but where a planet stands on its orbit then is not known to anybody."
+  ],
+  [
+   "Drawn for the story",
+   "The cloud, the disk, the nebula, the supernova and the molten Earth are likenesses, made of noise and not of a simulation. The continents of today are only there so that you recognize the Earth. The last cooling of the white dwarf follows Mestel's law, and its very end is a guess. The heavy star and its supernova stand where our Sun is, but that never happens."
+  ],
+  [
+   "The Big Bang",
+   "A likeness of two million points, and not a simulation. The times and the order of what happens are those that science knows. Nobody could have watched it from outside, because it happened everywhere."
+  ],
+  [
+   "My sky",
+   "Stars, planets, the Sun and the Moon stand where they did: nine places between 1931 and 2027 are within 0.06 degrees of JPL Horizons. The bending of light by the air is left out, and so is the weather. The hills are invented. The lines of the constellations are drawn by us, and other books draw them differently."
+  ],
+  [
+   "Among the stars",
+   "The distances and motions of 34,161 stars are those that ESA's satellite Hipparcos measured. Far stars are less certain, and those whose distance is only a guess are left out, except bright ones that belong to a constellation. Each star flies straight on, and only sideways, because Hipparcos did not measure how fast stars come closer or move away. So the closest stars are less exact in the far past and future. The Milky Way behind them is a picture and stays as we see it from home."
+  ],
+  [
+   "Space missions",
+   "The paths are those that JPL publishes, thinned out. Close to a planet they are drawn as seen from that planet, so heights and times are right. The planets, the stars and the light are where they were then, but moons may be off by some degrees. The craft have their real size. Their antenna looks to the Earth, and Parker's shield to the Sun; everything else about how they were turned is a guess. Some light from the camera helps where you would only see a shadow. The comet is drawn as a ball, but it looks like a duck."
+  ],
+  [
+   "The Moon landings",
+   "The voices are the real ones from 1969 to 1972, and the landings take as long as they did. Heights are those that the crews read out, with a smooth curve between them. How far they still had to go was put together from their speeds and from the usual way of a landing, so it is only about right, and so is how the lander leaned. The ground is measured from orbit, half a meter for each point beside the lander; the smallest craters, and the ones in the blurred parts of the maps, are invented. Some photos from orbit were taken in the afternoon, so their light was turned around. All landers look like the same model. The dust is a likeness, and nobody could see stars in the bright day of the Moon."
+  ],
+  [
+   "Perseverance on Mars",
+   "The path, and how the craft leaned, are what NASA's landing team worked out from its instruments. The voices are the real ones; in 2021 they came 11 minutes after the landing, here you hear them together with it. The rover is NASA's model. The capsule, the parachute, the jetpack and the ropes were built for this demo from their published sizes. How the parts that were thrown away flew on is made up, and so are the small stones, the dust, the haze and the color of the light."
+  ],
+  [
+   "A computer voice",
+   "The narrator is a synthetic voice, not a person: half of Kokoro's voice Heart and half of Nicole. The stories were written for this demo."
+  ],
+  [
+   "Music",
+   "Made by this program: slow chords, and a bell for each planet from Mercury to Uranus when it has gone around the Sun once. Twelve seconds are a year. The notes were chosen because they sound well together, they are not a measurement."
+  ],
+  [
+   "Under the hood",
+   "Everything there is measured while you watch. The load and the memory are those of the whole GPU, also from other programs. The times of the kernels come from TornadoVM's profiler, which looks at one picture in ninety."
+  ]
+ ],
+ "data": [
+  {
+   "name": "JPL Small-Body Database Query API",
+   "by": "NASA/JPL-Caltech, Solar System Dynamics",
+   "for": "Orbits, names and brightness of all asteroids and comets",
+   "url": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html"
+  },
+  {
+   "name": "JPL Horizons",
+   "by": "NASA/JPL-Caltech, Solar System Dynamics",
+   "for": "Positions of 460 moons and the dwarf planets, the paths of seven spacecraft, and the test of all positions",
+   "url": "https://ssd.jpl.nasa.gov/horizons/"
+  },
+  {
+   "name": "NASA 3D Resources",
+   "by": "NASA and the teams of the missions",
+   "for": "3D models of Voyager, Cassini, New Horizons, Rosetta, Juno, Parker Solar Probe, the Apollo lunar module and the Perseverance rover. New Horizons comes in parts for a 3D printer; its colors are ours",
+   "url": "https://github.com/nasa/NASA-3D-Resources"
+  },
+  {
+   "name": "Approximate Positions of the Planets",
+   "by": "E. M. Standish and J. G. Williams, NASA/JPL-Caltech",
+   "for": "The planets from 3000 BC to 3000 AD",
+   "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html"
+  },
+  {
+   "name": "Planetary Satellite Mean Elements and Physical Parameters",
+   "by": "NASA/JPL-Caltech, Solar System Dynamics",
+   "for": "List of moons, their masses and sizes",
+   "url": "https://ssd.jpl.nasa.gov/sats/"
+  },
+  {
+   "name": "Planetary Physical Parameters",
+   "by": "NASA/JPL-Caltech, Solar System Dynamics",
+   "for": "Size, mass and day of the planets",
+   "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html"
+  },
+  {
+   "name": "The Hipparcos Catalogue, new reduction",
+   "by": "ESA, F. van Leeuwen, from the Gaia Archive",
+   "for": "37,619 stars, with their colors, and how far away 34,161 stars are and how they move",
+   "url": "https://www.cosmos.esa.int/web/hipparcos"
+  },
+  {
+   "name": "Astropedia and the USGS map server",
+   "by": "USGS Astrogeology Science Center",
+   "for": "Surface maps of planets and moons",
+   "url": "https://astrogeology.usgs.gov/search"
+  },
+  {
+   "name": "Global Imagery Browse Services (GIBS)",
+   "by": "NASA Earth Science Data and Information System (ESDIS)",
+   "for": "The clouds of two days ago, and the lights of the night",
+   "url": "https://nasa-gibs.github.io/gibs-api-docs/"
+  },
+  {
+   "name": "Blue Marble Next Generation",
+   "by": "Reto Stöckli, NASA Earth Observatory",
+   "for": "The ground of the Earth",
+   "url": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/"
+  },
+  {
+   "name": "CGI Moon Kit",
+   "by": "Ernie Wright and Noah Petro, NASA Scientific Visualization Studio",
+   "for": "The Moon in color",
+   "url": "https://svs.gsfc.nasa.gov/4720"
+  },
+  {
+   "name": "Deep Star Maps 2020",
+   "by": "Ernie Wright, NASA Scientific Visualization Studio, with data of ESA's Gaia mission",
+   "for": "The Milky Way",
+   "url": "https://svs.gsfc.nasa.gov/4851"
+  },
+  {
+   "name": "MIST, MESA Isochrones and Stellar Tracks, version 1.2",
+   "by": "J. Choi, A. Dotter, C. Conroy and others",
+   "for": "The lives of a star like the Sun and of one twenty times as heavy",
+   "url": "https://mist.science"
+  },
+  {
+   "name": "NASA Image and Video Library",
+   "by": "NASA and its partners",
+   "for": "All photos, with their titles and texts",
+   "url": "https://images.nasa.gov"
+  },
+  {
+   "name": "Lunar Reconnaissance Orbiter Camera: heights and pictures of the landing sites",
+   "by": "NASA/GSFC/Arizona State University",
+   "for": "The ground around the six landing sites",
+   "url": "https://wms.lroc.im-ldi.com/lroc/rdr_product_select"
+  },
+  {
+   "name": "LOLA heights and the wide-angle mosaic of the Moon",
+   "by": "NASA/GSFC, Arizona State University and USGS Astrogeology",
+   "for": "The hills farther away",
+   "url": "https://astrogeology.usgs.gov/search"
+  },
+  {
+   "name": "Apollo Lunar Surface Journal",
+   "by": "Eric M. Jones, Ken Glover and many volunteers",
+   "for": "Where to find NASA's recordings of the radio, and when who said what",
+   "url": "https://apollojournals.org/alsj/"
+  },
+  {
+   "name": "Mars 2020 reconstructed landing path and attitude (SPICE)",
+   "by": "F. Serricchio and the landing team, B. Semenov, NASA/JPL-Caltech, NAIF",
+   "for": "Where Perseverance was at every moment of its landing, and how it leaned",
+   "url": "https://naif.jpl.nasa.gov/pub/naif/MARS2020/kernels/"
+  },
+  {
+   "name": "Mars 2020 Terrain Relative Navigation maps",
+   "by": "R. L. Fergason and others, USGS Astrogeology, from pictures by HiRISE (NASA/JPL-Caltech/University of Arizona) and CTX (NASA/JPL-Caltech/MSSS)",
+   "for": "The ground of Jezero Crater",
+   "url": "https://astrogeology.usgs.gov/search/map/mars_2020_terrain_relative_navigation_hirise_dtm_mosaic"
+  },
+  {
+   "name": "MOLA heights and the Viking mosaic of Mars",
+   "by": "NASA/GSFC and USGS Astrogeology",
+   "for": "The hills farther away from Jezero",
+   "url": "https://astrogeology.usgs.gov/search"
+  },
+  {
+   "name": "Perseverance Rover's Descent and Touchdown on Mars: Onboard Camera Views",
+   "by": "NASA/JPL-Caltech",
+   "for": "The voices of mission control, and how the parachute looks",
+   "url": "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance%20Rover%E2%80%99s%20Descent%20and%20Touchdown%20on%20Mars"
+  },
+  {
+   "name": "Planetary Fact Sheet",
+   "by": "David R. Williams, NASA Goddard Space Flight Center",
+   "for": "Temperatures, air and other facts for the narrator's answers",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  },
+  {
+   "name": "Time Zone Database",
+   "by": "IANA and its volunteers, public domain",
+   "for": "Most of the towns of My sky, and what their clocks showed",
+   "url": "https://www.iana.org/time-zones"
+  }
+ ],
+ "missions": [
+  "Mariner 10",
+  "Viking 1 and 2",
+  "Voyager 1 and 2",
+  "Apollo 11, 12, 14, 15, 16 and 17",
+  "Magellan",
+  "Galileo",
+  "SOHO (ESA and NASA)",
+  "NEAR Shoemaker",
+  "Cassini-Huygens (NASA, ESA and ASI)",
+  "Mars Reconnaissance Orbiter",
+  "MESSENGER",
+  "Dawn",
+  "Lunar Reconnaissance Orbiter",
+  "Solar Dynamics Observatory",
+  "Curiosity",
+  "Perseverance and Ingenuity",
+  "Rosetta (ESA)",
+  "New Horizons",
+  "Juno",
+  "Artemis II",
+  "Hipparcos (ESA)",
+  "Gaia (ESA)",
+  "Suomi NPP and NOAA-21 (NASA and NOAA)",
+  "Parker Solar Probe"
+ ],
+ "papers": [
+  {
+   "text": "J. Meeus, Astronomical Algorithms, 2nd edition, Willmann-Bell, 1998. Chapter 47, after M. Chapront-Touzé and J. Chapront: the position of the Moon."
+  },
+  {
+   "text": "B. A. Archinal et al., Report of the IAU Working Group on Cartographic Coordinates and Rotational Elements: 2015. Celestial Mechanics and Dynamical Astronomy 130, 22, 2018: how the worlds turn.",
+   "url": "https://doi.org/10.1007/s10569-017-9805-5"
+  },
+  {
+   "text": "F. van Leeuwen, Validation of the new Hipparcos reduction. Astronomy & Astrophysics 474, 653-664, 2007.",
+   "url": "https://doi.org/10.1051/0004-6361:20078357"
+  },
+  {
+   "text": "J. Choi et al., Mesa Isochrones and Stellar Tracks (MIST) I. Solar-scaled Models. The Astrophysical Journal 823, 102, 2016.",
+   "url": "https://doi.org/10.3847/0004-637X/823/2/102"
+  },
+  {
+   "text": "A. Dotter, MESA Isochrones and Stellar Tracks (MIST) 0. The Astrophysical Journal Supplement Series 222, 8, 2016.",
+   "url": "https://doi.org/10.3847/0067-0049/222/1/8"
+  },
+  {
+   "text": "B. Paxton et al., Modules for Experiments in Stellar Astrophysics (MESA). The Astrophysical Journal Supplement Series 192, 3, 2011, and its later parts of 2013, 2015 and 2018.",
+   "url": "https://doi.org/10.1088/0067-0049/192/1/3"
+  },
+  {
+   "text": "K.-P. Schröder and R. C. Smith, Distant future of the Sun and Earth revisited. Monthly Notices of the Royal Astronomical Society 386, 155-163, 2008.",
+   "url": "https://doi.org/10.1111/j.1365-2966.2008.13022.x"
+  },
+  {
+   "text": "L. Mestel, On the theory of white dwarf stars. Monthly Notices of the Royal Astronomical Society 112, 583, 1952: how they cool.",
+   "url": "https://doi.org/10.1093/mnras/112.6.583"
+  },
+  {
+   "text": "J. M. A. Danby, Fundamentals of Celestial Mechanics, 2nd edition, Willmann-Bell, 1988: how to begin with Kepler's equation."
+  },
+  {
+   "text": "R. V. Wagner et al., Coordinates of anthropogenic features on the Moon. Icarus 283, 92-103, 2017: where the landers stand.",
+   "url": "https://doi.org/10.1016/j.icarus.2016.05.011"
+  },
+  {
+   "text": "W. F. Rogers, Apollo Lunar Module Landing Gear. NASA, 1972: how fast it may touch the ground, and how steep that may be.",
+   "url": "https://ntrs.nasa.gov/citations/19730010151"
+  },
+  {
+   "text": "R. W. Orloff, Apollo by the Numbers: A Statistical Reference. NASA SP-4029, 2000: how much fuel was left.",
+   "url": "https://ntrs.nasa.gov/citations/20010008244"
+  }
+ ],
+ "software": [
+  {
+   "name": "TornadoVM",
+   "by": "Beehive Lab, The University of Manchester",
+   "for": "Java on the GPU: orbits, light and pictures",
+   "license": "Apache 2.0",
+   "url": "https://github.com/beehive-lab/TornadoVM"
+  },
+  {
+   "name": "jinfer and jam",
+   "by": "qxotic",
+   "for": "Recorded the narrator, in Java",
+   "license": "Apache 2.0",
+   "url": "https://github.com/qxoticai"
+  },
+  {
+   "name": "Kokoro-82M, voice Heart",
+   "by": "hexgrad, GGUF by simonfxr",
+   "for": "The narrator's voice",
+   "license": "Apache 2.0",
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "Misaki",
+   "by": "hexgrad",
+   "for": "How to pronounce the stories",
+   "license": "Apache 2.0",
+   "url": "https://github.com/hexgrad/misaki"
+  },
+  {
+   "name": "cut-me-a-trailer",
+   "by": "Michalis Papadimitriou",
+   "for": "The example for using the voice",
+   "license": "Apache 2.0",
+   "url": "https://github.com/mikepapadim/cut-me-a-trailer"
+  },
+  {
+   "name": "TeaVM",
+   "by": "Alexey Andreev and others",
+   "for": "Turns the Java into JavaScript",
+   "license": "Apache 2.0",
+   "url": "https://teavm.org"
+  }
+ ]
+}
