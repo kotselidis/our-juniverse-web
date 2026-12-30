@@ -1,0 +1,47 @@
+# id | name | parent | JPL number | radius km | mass 10^24 kg | day in hours (- is backwards) | map | tint r g b | where the surface comes from | photos
+sun|Sun||10|695700|1988400|609.1||1 .9 .7|Calculated|PIA26681 GSFC_20171208_Archive_e000923 PIA03149 PIA21836
+mercury|Mercury|sun|199|2439.4|0.330103|1407.5|mercury|1.35 1.25 1.15|MESSENGER, NASA|PIA15162 PIA16853 PIA12051
+venus|Venus|sun|299|6051.8|4.86731|-5832.4|venus|1 1 1|Radar of Magellan, NASA: this is under the clouds, in false color|PIA23791 PIA00104 PIA00271
+earth|Earth|sun|399|6371.0|5.97217|23.934|earth|1 1 1|Blue Marble, NASA: without clouds|as17-148-22727 PIA18033 art002e021278 PIA00452
+mars|Mars|sun|499|3389.5|0.641691|24.623|mars|1.12 1.05 .85|Viking, NASA|PIA00407 PIA22207 PIA24173 PIA02653
+jupiter|Jupiter|sun|599|69911|1898.125|9.925|jupiter|1 1 1|Cassini, NASA|PIA21775 PIA21387 PIA21772 PIA21108
+saturn|Saturn|sun|699|58232|568.317|10.656||1 1 1|No probe made a full map: colors are approximate|PIA11141 PIA17172 PIA06193 PIA18308
+uranus|Uranus|sun|799|25362|86.8099|-17.24||1 1 1|No probe made a full map: colors are approximate|PIA18182 PIA01391 PIA01361
+neptune|Neptune|sun|899|24622|102.4092|16.11||1 1 1|No probe made a full map: colors are approximate|PIA01492 PIA02210 PIA01493 PIA01539
+pluto|Pluto|sun|999|1188.3|0.013029|-153.29|pluto|1.14 1 .84|New Horizons, NASA: a gray map, tinted. Dark gray parts were never seen|PIA19857 PIA09113 PIA19966
+ceres|Ceres|sun|1|469.7|0.000938|9.07||.62 .6 .58|No map in this version: color is approximate|PIA19562 PIA21906 PIA21227
+vesta|Vesta|sun|4|261.4|0.000259|5.34||.85 .8 .72|No map in this version: color is approximate|PIA15678 PIA15506
+eris|Eris|sun|136199|1163|0.01638|||.95 .95 .93|No probe has been there|
+haumea|Haumea|sun|136108|780|0.004006|3.92||.95 .95 .95|No probe has been there|
+makemake|Makemake|sun|136472|715||22.83||.95 .82 .7|No probe has been there|
+sedna|Sedna|sun|90377|498||||.9 .55 .4|No probe has been there|
+halley|Halley's Comet|sun|1P|5.5||||.6 .6 .6|No map in this version|
+67p|Comet 67P|sun|67P|1.7||12.4||.5 .48 .46|No map in this version|PIA18899 PIA21068
+eros|Eros|sun|433|8.42||5.27||.8 .7 .58|No map in this version|PIA02923 PIA02492
+bennu|Bennu|sun|101955|0.245||4.297||.42 .42 .44|No map in this version|
+moon|Moon|earth|301||||moon|1 1 1|Lunar Reconnaissance Orbiter, NASA|PIA00405 as11-40-5903 as11-40-5874 PIA00342
+phobos|Phobos|mars|401||||phobos|.95 .85 .78|Viking, NASA|PIA10368
+deimos|Deimos|mars|402||||deimos|.95 .87 .78|Viking, NASA|PIA11826
+io|Io|jupiter|501||||io|1.1 1.1 1|Voyager and Galileo, NASA|PIA02308 PIA00738 PIA03885
+europa|Europa|jupiter|502||||europa|1.1 1.02 .92|Voyager and Galileo, NASA: a gray map, tinted|PIA19048 PIA20028 PIA03878
+ganymede|Ganymede|jupiter|503||||ganymede|2.1 1.9 1.65|Voyager and Galileo, NASA: a gray map, tinted|PIA00716 PIA24682
+callisto|Callisto|jupiter|504||||callisto|1.4 1.28 1.12|Voyager and Galileo, NASA: a gray map, tinted|PIA03456 PIA00514
+amalthea|Amalthea|jupiter|505|||||.75 .45 .35|No map in this version|PIA01074
+mimas|Mimas|saturn|601||||mimas|1.1 1.1 1.1|Cassini, NASA and ESA|PIA12570 PIA12761
+enceladus|Enceladus|saturn|602||||enceladus|2.2 2.26 2.32|Cassini, NASA and ESA|PIA06254 PIA11688 PIA17203
+tethys|Tethys|saturn|603||||tethys|1.2 1.2 1.18|Cassini, NASA and ESA|PIA11624
+dione|Dione|saturn|604||||dione|1.2 1.2 1.2|Cassini, NASA and ESA|PIA17195 PIA12635
+rhea|Rhea|saturn|605||||rhea|1.15 1.13 1.1|Cassini and Voyager, NASA and ESA|PIA11630 PIA10494
+titan|Titan|saturn|606||||titan|1.15 .85 .5|Infrared of Cassini, NASA and ESA: this is under the haze, tinted|PIA14602 PIA07232 PIA07236 PIA17031
+hyperion|Hyperion|saturn|607|||||.75 .66 .55|No map in this version|PIA07740 PIA14583
+iapetus|Iapetus|saturn|608||||iapetus|1.1 1.05 .95|Cassini, NASA and ESA: exaggerated color|PIA08384 PIA07660
+phoebe|Phoebe|saturn|609||||phoebe|.8 .78 .76|Cassini, NASA and ESA: gray parts were never seen|PIA06073
+pan|Pan|saturn|618|||||.85 .82 .78|No map in this version|PIA21436
+ariel|Ariel|uranus|701|||||.8 .78 .76|Only half was ever seen, by Voyager 2|PIA00037 PIA01356
+umbriel|Umbriel|uranus|702|||||.45 .45 .46|Only half was ever seen, by Voyager 2|PIA00040
+titania|Titania|uranus|703|||||.72 .67 .64|Only half was ever seen, by Voyager 2|PIA00036
+oberon|Oberon|uranus|704|||||.68 .62 .6|Only half was ever seen, by Voyager 2|PIA00034
+miranda|Miranda|uranus|705|||||.76 .75 .74|Only half was ever seen, by Voyager 2|PIA18185 PIA00044
+triton|Triton|neptune|801||||triton|1 .97 .95|Voyager 2, NASA: gray parts were never seen|PIA02246 PIA01538 PIA00340
+proteus|Proteus|neptune|808|||||.4 .4 .4|No map in this version|PIA00062
+charon|Charon|pluto|901||||charon|1.15 1.1 1.08|New Horizons, NASA: gray parts were never seen|PIA19968 PIA21128

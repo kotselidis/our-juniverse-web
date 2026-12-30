@@ -1,0 +1,42 @@
+# world or - | where it comes from | a fact for the narrator's answers
+mercury|NASA planetary fact sheet|The mean temperature of Mercury is 167 °C.
+venus|NASA planetary fact sheet|Venus is the hottest planet. Its mean temperature is 464 °C. The planet closest to the Sun, Mercury, is cooler, because it has almost no air to keep the heat.
+earth|NASA planetary fact sheet|The mean temperature of the Earth is 15 °C.
+moon|NASA planetary fact sheet|The mean temperature of the Moon is -20 °C.
+mars|NASA planetary fact sheet|The mean temperature of Mars is -65 °C. Its air is very thin and nearly all carbon dioxide, so people cannot breathe there without a space suit.
+jupiter|NASA planetary fact sheet|The mean temperature at the clouds of Jupiter is -110 °C.
+saturn|NASA planetary fact sheet|The mean temperature at the clouds of Saturn is -140 °C.
+uranus|NASA planetary fact sheet|The mean temperature at the clouds of Uranus is -195 °C.
+neptune|NASA planetary fact sheet|Neptune is the coldest planet. The mean temperature at its clouds is -200 °C.
+pluto|NASA planetary fact sheet|The mean temperature of Pluto is -225 °C.
+sun|NASA|The surface of the Sun has about 5,500 °C, and its core about 15 million °C. In the core, hydrogen becomes helium. This is called fusion, and it makes the Sun shine.
+-|NASA|Four planets have rings: Jupiter, Saturn, Uranus and Neptune. Those of Saturn are by far the brightest.
+-|NASA|The four planets close to the Sun, Mercury, Venus, Earth and Mars, are made of rock. Jupiter and Saturn are gas giants, mostly hydrogen and helium. Uranus and Neptune are ice giants.
+-|NASA|A planet goes around the Sun, is round from its own gravity, and has cleared its path of other things. A dwarf planet, such as Pluto, has not cleared its path. Astronomers decided this in 2006.
+-|NASA|Asteroids are pieces of rock and metal, left over from the birth of the planets. Most of them go around the Sun between Mars and Jupiter, in the asteroid belt.
+-|NASA|Comets are made of ice, dust and rock. When a comet comes close to the Sun, it gets warm, and gas and dust stream away from it as a tail. The tail points away from the Sun.
+-|NASA|A meteor, or shooting star, is a small piece of rock or dust that burns up in the air of the Earth. If something reaches the ground, it is called a meteorite.
+earth|NASA|There are seasons because the axis of the Earth is tilted by 23.4 degrees. In summer, your half of the Earth leans toward the Sun.
+moon|NASA|The Moon has phases because the Sun lights only one half of it, and we see that half from different sides while the Moon goes around the Earth.
+moon|NASA|In a solar eclipse the Moon stands between the Sun and the Earth, and its shadow falls on the Earth. In a lunar eclipse the Moon goes through the shadow of the Earth.
+moon|NASA|The Moon was probably made about 4.5 billion years ago, when a world of the size of Mars hit the young Earth.
+moon|NASA|The Moon and the Sun make the tides of the oceans with their gravity. The Moon does the most.
+mars|NASA|Mars looks red because there is iron in its dust, and the iron has rusted.
+-|NASA|There is no sound in space, because there is no air that could carry it.
+-|NASA|Nobody has found life beyond the Earth so far. The best places to look are Mars, Europa and Enceladus.
+-|NASA|A light-year is the way that light goes in one year, about 9.5 trillion km. The nearest star after the Sun is Proxima Centauri, about 4.2 light-years away.
+-|NASA|Our solar system is part of the Milky Way, a galaxy with at least 100 billion stars. The Sun needs about 230 million years for one trip around its middle.
+-|NASA|A black hole is a place where gravity is so strong that not even light can leave it. The Sun is too light to become one. There is none in the solar system.
+-|NASA|The solar system is about 4.6 billion years old.
+jupiter|NASA|The Great Red Spot of Jupiter is a storm. The gravity on top of the clouds is about two and a half times that of the Earth.
+-|NASA|The Kuiper belt is a wide ring of icy worlds beyond Neptune. Pluto, Haumea and Makemake are in it.
+-|NASA|How long spacecraft traveled: to the Moon about 3 days with Apollo, to Mars about 7 months, to Jupiter 5 years with Juno, to Saturn almost 7 years with Cassini, to Neptune 12 years with Voyager 2, to Pluto nine and a half years with New Horizons.
+moon|NASA|The Moon is the only other world where people have been. Nobody has landed on a planet or on another moon, only spacecraft without people.
+moon|NASA|The crew of Apollo 11 in July 1969: Neil Armstrong and Buzz Aldrin walked on the Moon, and Michael Collins stayed in orbit. They were the first people on the Moon.
+moon|NASA|The crew of Apollo 12 in November 1969: Pete Conrad and Alan Bean walked on the Moon, and Richard Gordon stayed in orbit.
+moon|NASA|The crew of Apollo 13 in April 1970: Jim Lovell, Jack Swigert and Fred Haise. An oxygen tank exploded on the way, so they could not land. They flew around the Moon and came home safely.
+moon|NASA|The crew of Apollo 14 in February 1971: Alan Shepard and Edgar Mitchell walked on the Moon, and Stuart Roosa stayed in orbit.
+moon|NASA|The crew of Apollo 15 in July 1971: David Scott and James Irwin walked on the Moon, and Alfred Worden stayed in orbit.
+moon|NASA|The crew of Apollo 16 in April 1972: John Young and Charles Duke walked on the Moon, and Ken Mattingly stayed in orbit.
+moon|NASA|The crew of Apollo 17 in December 1972: Eugene Cernan and Harrison Schmitt walked on the Moon, and Ronald Evans stayed in orbit. They were the last people on the Moon so far.
+moon|NASA|Why people stopped going to the Moon: three more landings, Apollo 18, 19 and 20, were planned, but they were canceled in 1970 because the money for NASA was cut.

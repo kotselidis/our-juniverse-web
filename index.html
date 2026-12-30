@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Juniverse</title>
+<script src="togo/page.js"></script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='9' fill='%23ffc46b'/><ellipse cx='16' cy='16' rx='15' ry='5' fill='none' stroke='%23e9e2d2' stroke-width='1.6' transform='rotate(-20 16 16)'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="space" width="1600" height="896" tabindex="0" aria-label="The solar system. Drag or use the arrow keys to look around, scroll or use plus and minus to come closer."></canvas>
+<div id="names" aria-label="Worlds in the picture"></div>
+
+<nav id="modes" aria-label="What to see">
+  <button data-to="tonight" aria-current="true">Tonight</button><button data-to="sky">My sky</button><button data-to="deep">Among the stars</button><button data-to="bang">From the Big Bang</button><button data-to="heavy">A heavier Sun</button><button data-to="missions" aria-expanded="false" aria-controls="missions">Space missions</button><button data-to="hop">Land it yourself</button>
+</nav>
+
+<section id="missions" aria-label="Space missions" hidden></section>
+
+<header>
+  <h1>Our Juniverse</h1>
+  <form id="search" role="search">
+    <input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="Find any world: Titan, Bennu, 99942" aria-label="Find a planet, moon, asteroid or comet" aria-controls="found">
+    <ul id="found" hidden></ul>
+  </form>
+</header>
+
+<aside id="panel" aria-label="About this world" hidden>
+  <div id="top"><div><p id="kind"></p><h2 id="name"></h2></div><button id="close" aria-label="Close">×</button></div>
+  <div id="story"><p id="text"></p><button id="say">Listen</button></div>
+  <dl id="facts"></dl>
+  <p id="source"></p>
+  <section id="photos" aria-label="Photos from space missions"></section>
+  <section id="moons"></section>
+</aside>
+
+<aside id="star" aria-label="This moment" hidden>
+  <p id="age"></p>
+  <p id="stage"></p>
+  <dl id="now4"></dl>
+  <canvas id="map" width="560" height="380" role="img" aria-label="Hertzsprung-Russell diagram: how hot and how bright the star is"></canvas>
+  <button id="shot" hidden><img alt=""><small></small></button>
+  <p id="maptext">Hot stars are on the left, bright ones at the top. The line is the way of this star through its life.</p>
+</aside>
+
+<section id="sky" aria-label="My sky" hidden>
+  <h2>My sky</h2>
+  <p id="skyhint">Pick a town and a day, like the one when you were born.</p>
+  <form id="skyform">
+    <label>Town<input id="town" type="text" required autocomplete="off" spellcheck="false" placeholder="Athens" aria-controls="townlist"></label>
+    <ul id="townlist" hidden></ul>
+    <label>Day<input id="skydate" type="date" min="1000-01-01" max="2999-12-31"></label>
+    <label>Time<input id="skytime" type="time"></label>
+    <button class="main">Show the sky</button><button type="button" id="skynow">Now</button>
+  </form>
+  <p id="skytrouble" role="alert"></p>
+  <p id="skyclock"></p>
+  <p id="skytext"></p>
+  <div id="skyup"></div>
+  <div id="skydo"><button id="daylight" aria-pressed="false">Daylight</button><button id="skywide" hidden>Whole sky</button></div>
+</section>
+
+<section id="deep" aria-label="Among the stars" hidden>
+  <h2 id="starname"></h2>
+  <dl id="starfacts"></dl>
+  <p id="startext"></p>
+  <div id="stars">
+    <p>Fly to a star</p>
+    <button type="button" data-id="s-Alpha Centauri">Alpha Centauri</button><button type="button" data-id="s-Sirius">Sirius</button><button type="button" data-id="s-Vega">Vega</button><button type="button" data-id="s-Arcturus">Arcturus</button><button type="button" data-id="s-Betelgeuse">Betelgeuse</button>
+    <p>Look from home, then drag</p>
+    <button type="button" data-id="f-Big Dipper">Big Dipper</button><button type="button" data-id="f-Orion">Orion</button><button type="button" data-id="f-Cassiopeia">Cassiopeia</button><button type="button" data-id="f-Leo">Leo</button><button type="button" data-id="f-Southern Cross">Southern Cross</button>
+    <p>See it all</p>
+    <button type="button" data-id="sun">Around the Sun</button><button type="button" data-id="out">From outside</button>
+  </div>
+  <div id="yearsbox">
+    <label for="years">The sky through time</label><b id="yearstext">Today</b>
+    <input id="years" type="range" min="-100" max="100" step="0.5" value="0" aria-describedby="yearstext">
+    <div><button type="button" id="yearsplay">Let it run</button><button type="button" id="yearsnow">Today</button></div>
+  </div>
+</section>
+
+<section id="hop" aria-label="Your flight" hidden>
+  <p id="hopwhat">Height above the ground</p>
+  <p id="high"></p>
+  <dl id="gauges">
+    <div id="g-falls"><dt>Coming down</dt><dd></dd></div>
+    <div id="g-slides"><dt>Along the ground</dt><dd></dd></div>
+    <div id="g-steep"><dt>Slope below you</dt><dd></dd></div>
+    <div id="g-away"><dt>To Armstrong's spot</dt><dd></dd></div>
+  </dl>
+  <div class="row"><canvas id="cross" width="240" height="240" role="img" aria-label="Which way you drift, seen from above"></canvas><p id="crosstext"></p></div>
+  <div class="tank"><span>Fuel</span><b id="fuel"></b><i><i id="fuelbar"></i></i></div>
+  <div class="tank"><span>Safe landings still possible</span><b id="safe"></b><i><i id="safebar"></i></i></div>
+  <p id="hopnote"></p>
+</section>
+
+<section id="brief" aria-label="Land it yourself" hidden>
+  <h2 id="brieftitle"></h2>
+  <p id="brieftext"></p>
+  <div id="briefmore"></div>
+  <div class="keys" id="keys">
+    <div><span><kbd>↑</kbd> <kbd>↓</kbd></span>lean forward, lean back to brake</div>
+    <div><span><kbd>←</kbd> <kbd>→</kbd></span>lean to the left or right</div>
+    <div><span><kbd>W</kbd> <kbd>S</kbd></span>more engine, or less: come down slower or faster</div>
+    <div><span><kbd>C</kbd></span>let the computer fly, and take over again</div>
+  </div>
+  <fieldset id="tank"><legend>Fuel</legend>
+    <label><input type="radio" name="tank" value="0" checked> as in 1969</label><label><input type="radio" name="tank" value="60"> hard: for only 60 seconds</label>
+  </fieldset>
+  <div id="briefdo"><button id="fly" class="main">Take over</button><button id="watchit">Watch the computer land</button></div>
+</section>
+
+<section id="tech" aria-label="Technology">
+  <button id="techhead" aria-expanded="true"><span>Under the hood</span><b id="techshort"></b></button>
+  <div id="techbody">
+    <div class="load"><div><b id="load">–</b><small id="gpu">GPU</small></div><canvas id="curve" width="300" height="76" role="img" aria-label="Load of the GPU in the last minute"></canvas></div>
+    <dl id="numbers"></dl>
+    <h3>One picture on the GPU, <span id="frame"></span></h3>
+    <div id="bar"></div>
+    <div id="key"></div>
+    <dl id="stack"></dl>
+  </div>
+</section>
+
+<footer>
+  <p id="said" role="status">Starting</p>
+  <nav id="planets" aria-label="Fly to"></nav>
+  <div id="chapters" hidden>
+    <div id="chaptertitle"><b id="title"></b><span id="when"></span></div>
+    <div id="line" role="slider" tabindex="0" aria-label="Moment in the story" aria-valuemin="0"></div>
+  </div>
+  <div id="time">
+    <div class="group tonight"><b id="day"></b><button id="now">Now</button><button id="eclipse">Next eclipse</button></div>
+    <label class="group tonight"><input id="pace" type="range" min="-9" max="9" step="1" value="1" aria-label="How fast time passes"><output id="fast">Real time</output></label>
+    <div class="group" id="sticks" hidden>
+      <button data-key="ArrowLeft" aria-label="Lean left">←</button><button data-key="ArrowUp" aria-label="Lean forward">↑</button><button data-key="ArrowDown" aria-label="Lean back">↓</button><button data-key="ArrowRight" aria-label="Lean right">→</button>
+      <button data-key="KeyW">Slower down</button><button data-key="KeyS">Faster down</button>
+      <button id="auto" aria-pressed="false">Computer</button><button id="again">Start again</button>
+    </div>
+    <div class="group" id="play" hidden><button id="pause" class="main">Pause</button><button id="back">Previous</button><button id="on">Next</button></div>
+    <div class="group"><button id="tour" class="main">Grand Tour</button><button id="voice" aria-pressed="true">Voice on</button><button id="music" aria-pressed="true">Music on</button><button id="rocks" aria-pressed="true">Asteroids</button><button id="lines" aria-pressed="true">Orbits</button><button id="thanks">Credits</button></div>
+  </div>
+  <p id="count"></p>
+</footer>
+
+<dialog id="credits" aria-labelledby="creditstitle">
+  <div id="credithead"><h2 id="creditstitle">Credits and references</h2><button id="closecredits" aria-label="Close">×</button></div>
+  <div id="creditbody"></div>
+</dialog>
+<dialog id="big" aria-label="Photo"><button id="closebig" aria-label="Close">×</button><img alt=""><div></div></dialog>
+<audio id="narrator"></audio>
+<audio id="radio"></audio>
+<script type="module" src="app.js"></script>
+</body>
+</html>
